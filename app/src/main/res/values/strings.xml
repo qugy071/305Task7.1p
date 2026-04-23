@@ -1,0 +1,20 @@
+<resources>
+    <string name="app_name">Lost And Found</string>
+    <string name="create_new_advert">Create a new advert</string>
+    <string name="show_all_items">Show all lost and found items</string>
+    <string name="lost">Lost</string>
+    <string name="found">Found</string>
+    <string name="save_advert">Save Advert</string>
+    <string name="remove_advert">Remove Advert</string>
+    <string name="choose_image">Choose Image</string>
+    <string name="selected_image">Image selected</string>
+    <string name="no_image_selected">No image selected</string>
+    <string name="created_at_label">Posted</string>
+    <string name="filter_category">Filter by category</string>
+    <string name="all_categories">All categories</string>
+    <string name="advert_details">Advert Details</string>
+    <string name="search_results_empty">No adverts available.</string>
+    <string name="delete_confirmation">This advert has been removed.</string>
+    <string name="pick_date">Pick date</string>
+    <string name="image_required">Please choose an image.</string>
+</resources>
